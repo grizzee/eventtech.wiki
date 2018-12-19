@@ -2,7 +2,7 @@
 - Licht
 - Video
   - [Hersteller](https://github.com/grizzee/Eventtech-Wiki/wiki/Video#hersteller)
-    - Video Hardware
+    - [Videotechnik Hardware](https://github.com/grizzee/Eventtech-Wiki/wiki/Video#videotechnik-hardware)
 - Recherchen
 - Lösungen
   
