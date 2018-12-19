@@ -5,3 +5,5 @@
 - Lindy
 - Aja [aja.com](aja.com)
 - Analogway
+- Gefen Video
+- Videodata [videodate.de](videodata.de)
