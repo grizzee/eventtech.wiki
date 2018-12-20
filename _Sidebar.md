@@ -1,4 +1,5 @@
-- Audio
+- [Audio](https://github.com/grizzee/Eventtech-Wiki/wiki/Audio#audio)
+  - [Audiozuspieler](https://github.com/grizzee/Eventtech-Wiki/wiki/Audio#audiozuspieler)
 - Licht
 - Video
   - [Hersteller](https://github.com/grizzee/Eventtech-Wiki/wiki/Video#hersteller)
