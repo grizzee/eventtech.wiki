@@ -2,6 +2,7 @@
 ## Hersteller
 ### Videotechnik Hardware
 - Atlona [atlona.com](atlona.com)
+- Blackmagicdesign
 - Lindy
 - Aja [aja.com](aja.com)
 - Analogway
